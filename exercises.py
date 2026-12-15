@@ -103,7 +103,7 @@ def _(mo):
 
     - `count_points` is the number of count points on that road category.
     - `total_vehicles` is the sum of `all_motor_vehicles`.
-    - `traffic_rank` is 1 for the busiest road category, 2 for the next, and so on. Use a window function for this.
+    - `traffic_rank` is 1 for the busiest road category, 2 for the next, and so on.
     - Order by `traffic_rank`.
     """)
 

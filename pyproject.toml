@@ -2,7 +2,7 @@
 name = "traffic-counts"
 version = "0.1.0"
 description = "Welsh road traffic counts, DfT style"
-requires-python = ">=3.13"
+requires-python = ">=3.13,<3.15"
 dependencies = [
     "marimo==0.26.1",
     "duckdb==2.0.1",

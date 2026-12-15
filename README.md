@@ -5,7 +5,9 @@ used for the Senior Data (Product) Engineer interview coding exercise.
 
 ## Running it
 
-Requires Python 3.13+ and [uv](https://docs.astral.sh/uv/getting-started/installation/).
+Requires [uv](https://docs.astral.sh/uv/getting-started/installation/). The project is pinned to Python 3.13 (3.14 also works);
+uv downloads Python 3.13 itself if it is not already installed. Python 3.15 is not supported yet, because one of
+marimo's dependencies has no pre-built package for it.
 
 ```
 uv sync

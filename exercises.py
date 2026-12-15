@@ -134,7 +134,7 @@ def _(mo):
 
     **Part A.** Find out why the 2022 total is wrong.
 
-    **Part B.** Fix the query so that it reports the correct totals.
+    **Part B.** Fix the colleague's query, in its cell, so that it reports the correct totals.
     """)
 
 
@@ -164,16 +164,6 @@ def _(mo):
     _df = mo.sql(
         f"""
         -- Q3 Part A answer
-        select 'write your query here' as todo
-        """
-    )
-
-
-@app.cell
-def _(mo):
-    _df = mo.sql(
-        f"""
-        -- Q3 Part B answer
         select 'write your query here' as todo
         """
     )

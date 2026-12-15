@@ -92,23 +92,19 @@ def _(mo):
     mo.md("""
     ## Q2: Traffic by road category
 
-    **Tables:** `annual_traffic_flows`, `count_points`, `road_categories`.
+    **Tables:** `annual_traffic_flows`, `count_points`.
 
-    For 2025, what was the total daily traffic on each road category, and how does each category rank within its road type (Major or Minor)?
+    For 2025, what was the total daily traffic on each road category, and how do the categories rank from busiest to quietest?
 
     Return 5 rows with these columns:
 
-    | road_type | description | count_points | total_vehicles | rank_in_road_type |
-    |---|---|---|---|---|
+    | road_category | count_points | total_vehicles | traffic_rank |
+    |---|---|---|---|
 
     - `count_points` is the number of count points on that road category.
     - `total_vehicles` is the sum of `all_motor_vehicles`.
-    - `rank_in_road_type` is 1 for the busiest category within each road type, 2 for the next, and so on.
-    - Order by `road_type`, then `rank_in_road_type`.
-
-    **Suggested steps**
-    1. Join the tables and calculate `count_points` and `total_vehicles` for each road category in 2025.
-    2. Add `rank_in_road_type`. A window function can rank rows within each road type.
+    - `traffic_rank` is 1 for the busiest road category, 2 for the next, and so on. Use a window function for this.
+    - Order by `traffic_rank`.
     """)
 
 

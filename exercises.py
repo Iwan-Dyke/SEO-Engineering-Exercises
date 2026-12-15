@@ -90,25 +90,25 @@ def _(mo):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md("""
-    ## Q2: Annual traffic trend
+    ## Q2: Traffic by road category
 
-    **Tables:** `annual_traffic_flows`.
+    **Tables:** `annual_traffic_flows`, `count_points`, `road_categories`.
 
-    For each year from 2016 to 2025, calculate the total daily traffic across all count points in Wales and the percentage change on the previous year.
+    For 2025, what was the total daily traffic on each road category, and how does each category rank within its road type (Major or Minor)?
 
-    Return 10 rows with these columns:
+    Return 5 rows with these columns:
 
-    | year | count_points | total_vehicles | pct_change |
-    |---|---|---|---|
+    | road_type | description | count_points | total_vehicles | rank_in_road_type |
+    |---|---|---|---|---|
 
-    - `count_points` is the number of count points that year.
+    - `count_points` is the number of count points on that road category.
     - `total_vehicles` is the sum of `all_motor_vehicles`.
-    - `pct_change` is the change in `total_vehicles` on the previous year, as a percentage rounded to 1 decimal place. It is `null` for 2016.
-    - Order by `year`.
+    - `rank_in_road_type` is 1 for the busiest category within each road type, 2 for the next, and so on.
+    - Order by `road_type`, then `rank_in_road_type`.
 
     **Suggested steps**
-    1. Calculate `count_points` and `total_vehicles` for each year.
-    2. Add `pct_change`. A window function can give you the previous row's value.
+    1. Join the tables and calculate `count_points` and `total_vehicles` for each road category in 2025.
+    2. Add `rank_in_road_type`. A window function can rank rows within each road type.
     """)
 
 
